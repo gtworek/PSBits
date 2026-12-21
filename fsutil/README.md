@@ -1,0 +1,164 @@
+# `fsutil` command tree 
+(as of 2026-12-21 and version 10.0.26300.10253)
+
+This tree reflects commands listed by the local `fsutil` executable. Leaves link to captured help; `docs` links point to relevant Microsoft Learn documentation. 
+
+- `fsutil` — List of supported subcommands ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil))
+  - `fsutil 8dot3name` — 8dot3name management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-8dot3name))
+    - [`fsutil 8dot3name query`](help/8dot3name_query.md) — Query the current setting for the shortname behavior on the system
+    - [`fsutil 8dot3name scan`](help/8dot3name_scan.md) — Scan for impacted registry entries
+    - [`fsutil 8dot3name set`](help/8dot3name_set.md) — Change the setting that controls the shortname behavior on the system
+    - [`fsutil 8dot3name strip`](help/8dot3name_strip.md) — Remove the shortnames for all files within a directory
+  - `fsutil behavior` — Control file system behavior ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-behavior))
+    - [`fsutil behavior query`](help/behavior_query.md) — Query the file system behavior parameters
+    - [`fsutil behavior set`](help/behavior_set.md) — Change the file system behavior parameters
+  - `fsutil bypassIo` — BypassIo management
+    - [`fsutil bypassIo State`](help/bypassio_state.md) — Returns the BypassIo state for the given file/directory ([docs](https://learn.microsoft.com/en-us/windows-hardware/drivers/ifs/bypassio#determining-whether-bypassio-is-working))
+  - `fsutil clfs` — CLFS logfile management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-clfs))
+    - [`fsutil clfs authenticate`](help/clfs_authenticate.md) — Add authentication codes to an existing CLFS logfile.
+  - `fsutil dax` — Dax volume management
+    - [`fsutil dax queryFileAlignment`](help/dax_queryfilealignment.md) — Query file alignment on dax volume
+  - `fsutil devdrv` — Developer volume management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-devdrv))
+    - [`fsutil devdrv query`](help/devdrv_query.md) — Query developer volume information
+    - [`fsutil devdrv enable`](help/devdrv_enable.md) — Enable developer volume support on this machine
+    - [`fsutil devdrv disable`](help/devdrv_disable.md) — Disable developer volume support on this machine
+    - [`fsutil devdrv trust`](help/devdrv_trust.md) — Trust the given developer volume
+    - [`fsutil devdrv untrust`](help/devdrv_untrust.md) — Untrust the given developer volume
+    - [`fsutil devdrv setFiltersAllowed`](help/devdrv_setfiltersallowed.md) — Set the list of allowed filters for developer volume
+    - [`fsutil devdrv clearFiltersAllowed`](help/devdrv_clearfiltersallowed.md) — Clear the list of allowed filters for developer volume
+  - `fsutil dirty` — Manage volume dirty bit ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-dirty))
+    - [`fsutil dirty query`](help/dirty_query.md) — Query the dirty bit
+    - [`fsutil dirty set`](help/dirty_set.md) — Set the dirty bit
+  - `fsutil file` — File specific commands ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-file))
+    - [`fsutil file createNew`](help/file_createnew.md) — Creates a new file of a specified size
+    - [`fsutil file findBySID`](help/file_findbysid.md) — Find a file by security identifier
+    - [`fsutil file layout`](help/file_layout.md) — Query all the information available about the file
+    - [`fsutil file optimizeMetadata`](help/file_optimizemetadata.md) — Optimize metadata for a file
+    - [`fsutil file queryAllocRanges`](help/file_queryallocranges.md) — Query the allocated ranges for a file
+    - [`fsutil file queryCaseSensitiveInfo`](help/file_querycasesensitiveinfo.md) — Query the case sensitive information for a directory
+    - [`fsutil file queryEA`](help/file_queryea.md) — Query the extended attributes (EA) information for a file
+    - [`fsutil file queryExtents`](help/file_queryextents.md) — Query the extents for a file
+    - [`fsutil file queryExtentsAndRefCounts`](help/file_queryextentsandrefcounts.md) — Query the extents and their corresponding refcounts for a file
+    - [`fsutil file queryFileID`](help/file_queryfileid.md) — Queries the file ID of the specified file
+    - [`fsutil file queryFileNameById`](help/file_queryfilenamebyid.md) — Displays a random link name for the file ID
+    - [`fsutil file queryProcessesUsing`](help/file_queryprocessesusing.md) — Query the set of processes which have a file opened
+    - [`fsutil file queryOptimizeMetadata`](help/file_queryoptimizemetadata.md) — Query the optimize metadata state for a file
+    - [`fsutil file queryValidData`](help/file_queryvaliddata.md) — Queries the valid data length for a file
+    - [`fsutil file setCaseSensitiveInfo`](help/file_setcasesensitiveinfo.md) — Set the case sensitive information for a directory
+    - [`fsutil file setShortName`](help/file_setshortname.md) — Set the short name for a file
+    - [`fsutil file setValidData`](help/file_setvaliddata.md) — Set the valid data length for a file
+    - [`fsutil file setZeroData`](help/file_setzerodata.md) — Set the zero data for a file
+    - [`fsutil file setEOF`](help/file_seteof.md) — Sets the end of file for an existing file
+    - [`fsutil file setStrictlySequential`](help/file_setstrictlysequential.md) — Sets ReFS SMR file as strictly sequential
+  - `fsutil fsInfo` — File system information ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-fsinfo))
+    - [`fsutil fsInfo drives`](help/fsinfo_drives.md) — List all drives
+    - [`fsutil fsInfo driveType`](help/fsinfo_drivetype.md) — Query drive type for a drive
+    - [`fsutil fsInfo ntfsInfo`](help/fsinfo_ntfsinfo.md) — Query NTFS specific volume information
+    - [`fsutil fsInfo refsInfo`](help/fsinfo_refsinfo.md) — Query REFS specific volume information
+    - [`fsutil fsInfo sectorInfo`](help/fsinfo_sectorinfo.md) — Query sector information
+    - [`fsutil fsInfo statistics`](help/fsinfo_statistics.md) — Query file system statistics
+    - [`fsutil fsInfo volumeInfo`](help/fsinfo_volumeinfo.md) — Query volume information
+  - `fsutil hardlink` — Hard link management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-hardlink))
+    - [`fsutil hardlink create`](help/hardlink_create.md) — Create a hard link
+    - [`fsutil hardlink list`](help/hardlink_list.md) — Enumerate hard links on a file
+  - `fsutil objectID` — Object ID management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-objectid))
+    - [`fsutil objectID create`](help/objectid_create.md) — Create the object identifier
+    - [`fsutil objectID delete`](help/objectid_delete.md) — Delete the object identifier
+    - [`fsutil objectID query`](help/objectid_query.md) — Query the object identifier
+    - [`fsutil objectID set`](help/objectid_set.md) — Change the object identifier
+  - `fsutil quota` — Quota management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-quota))
+    - [`fsutil quota disable`](help/quota_disable.md) — Disable quota tracking and enforcement
+    - [`fsutil quota enforce`](help/quota_enforce.md) — Enable quota enforcement
+    - [`fsutil quota modify`](help/quota_modify.md) — Set disk quota for a user
+    - [`fsutil quota query`](help/quota_query.md) — Query disk quotas
+    - [`fsutil quota track`](help/quota_track.md) — Enable quota tracking
+    - [`fsutil quota violations`](help/quota_violations.md) — Display quota violations
+  - `fsutil repair` — Self healing management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-repair))
+    - [`fsutil repair enumerate`](help/repair_enumerate.md) — Enumerate the entries of a volume's corruption log
+    - [`fsutil repair initiate`](help/repair_initiate.md) — Initiate the repair of a file
+    - [`fsutil repair query`](help/repair_query.md) — Query the self healing state of the volume
+    - [`fsutil repair set`](help/repair_set.md) — Set the self healing state of the volume
+    - [`fsutil repair state`](help/repair_state.md) — Query the corruption state of the volume(s)
+    - [`fsutil repair wait`](help/repair_wait.md) — Wait for repair(s) to complete
+  - `fsutil reparsePoint` — Reparse point management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-reparsepoint))
+    - [`fsutil reparsePoint delete`](help/reparsepoint_delete.md) — Delete a reparse point
+    - [`fsutil reparsePoint query`](help/reparsepoint_query.md) — Query a reparse point
+  - `fsutil storageReserve` — Storage Reserve management
+    - [`fsutil storageReserve query`](help/storagereserve_query.md) — Query storage reserve area(s) of a volume
+    - [`fsutil storageReserve repair`](help/storagereserve_repair.md) — Repair storage reserve area(s) of a volume
+    - [`fsutil storageReserve findByID`](help/storagereserve_findbyid.md) — Find files by storage reserve ID
+  - `fsutil resource` — Transactional Resource Manager management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-resource))
+    - [`fsutil resource create`](help/resource_create.md) — Create a Secondary Transactional Resource Manager
+    - [`fsutil resource info`](help/resource_info.md) — Display information relating to a Transactional Resource Manager
+    - [`fsutil resource setAutoReset`](help/resource_setautoreset.md) — Set whether a default Transactional Resource Manager will clean its transactional metadata on next mount
+    - [`fsutil resource setAvailable`](help/resource_setavailable.md) — Set a Transactional Resource Manager to prefer availability over consistency
+    - [`fsutil resource setConsistent`](help/resource_setconsistent.md) — Set a Transactional Resource Manager to prefer consistency over availability
+    - `fsutil resource setLog` — Change characteristics of a running Transactional Resource Manager
+      - [`fsutil resource setLog growth`](help/resource_setlog_growth.md) — Change the automatic growth settings
+      - [`fsutil resource setLog maxExtents`](help/resource_setlog_maxextents.md) — Change the maximum number of containers
+      - [`fsutil resource setLog minExtents`](help/resource_setlog_minextents.md) — Change the minimum number of containers
+      - [`fsutil resource setLog mode`](help/resource_setlog_mode.md) — Switch between undo only logging and full logging
+      - [`fsutil resource setLog rename`](help/resource_setlog_rename.md) — Change the RM's Guid
+      - [`fsutil resource setLog shrink`](help/resource_setlog_shrink.md) — Change the automatic shrink settings
+      - [`fsutil resource setLog size`](help/resource_setlog_size.md) — Change the number of containers explicitly
+    - [`fsutil resource start`](help/resource_start.md) — Start a Transactional Resource Manager
+    - [`fsutil resource stop`](help/resource_stop.md) — Stop a Transactional Resource Manager
+  - `fsutil sparse` — Sparse file control ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-sparse))
+    - [`fsutil sparse queryFlag`](help/sparse_queryflag.md) — Query sparse
+    - [`fsutil sparse queryRange`](help/sparse_queryrange.md) — Query range
+    - [`fsutil sparse setFlag`](help/sparse_setflag.md) — Set sparse
+    - [`fsutil sparse setRange`](help/sparse_setrange.md) — Set sparse range
+  - `fsutil tiering` — Storage tiering property management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-tiering))
+    - [`fsutil tiering clearFlags`](help/tiering_clearflags.md) — Disable tiering behavior flags of a volume
+    - [`fsutil tiering queryFlags`](help/tiering_queryflags.md) — Display the tiering behavior flags of a volume
+    - [`fsutil tiering regionList`](help/tiering_regionlist.md) — List the regions of a volume and their respective storage tiers
+    - [`fsutil tiering setFlags`](help/tiering_setflags.md) — Enable tiering behavior flags of a volume
+    - [`fsutil tiering tierList`](help/tiering_tierlist.md) — List the storage tiers associated with a volume
+  - `fsutil trace` — File system trace management
+    - [`fsutil trace decode`](help/trace_decode.md) — Decode NTFS trace information
+    - [`fsutil trace query`](help/trace_query.md) — Query the state of NTFS trace session
+    - [`fsutil trace start`](help/trace_start.md) — Start a NTFS trace session
+    - [`fsutil trace stop`](help/trace_stop.md) — Stop a NTFS trace session
+  - `fsutil transaction` — Transaction management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-transaction))
+    - [`fsutil transaction commit`](help/transaction_commit.md) — Commit a specified transaction
+    - [`fsutil transaction fileinfo`](help/transaction_fileinfo.md) — Display transaction information for a specific file
+    - [`fsutil transaction list`](help/transaction_list.md) — Display currently running transactions
+    - [`fsutil transaction query`](help/transaction_query.md) — Display information on a specified transaction
+    - [`fsutil transaction rollback`](help/transaction_rollback.md) — Rollback a specified transaction
+  - `fsutil usn` — USN management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-usn))
+    - [`fsutil usn createJournal`](help/usn_createjournal.md) — Create a USN journal
+    - [`fsutil usn deleteJournal`](help/usn_deletejournal.md) — Delete a USN journal
+    - [`fsutil usn enableRangeTracking`](help/usn_enablerangetracking.md) — Enable write range tracking for a volume
+    - [`fsutil usn enumData`](help/usn_enumdata.md) — Enumerate USN data
+    - [`fsutil usn queryJournal`](help/usn_queryjournal.md) — Query the USN data for a volume
+    - [`fsutil usn readJournal`](help/usn_readjournal.md) — Reads the USN records in the USN journal
+    - [`fsutil usn readData`](help/usn_readdata.md) — Read the USN data for a file
+  - `fsutil volume` — Volume management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-volume))
+    - [`fsutil volume allocationReport`](help/volume_allocationreport.md) — Allocated clusters report
+    - [`fsutil volume diskFree`](help/volume_diskfree.md) — Query the free space of a volume
+    - [`fsutil volume dismount`](help/volume_dismount.md) — Dismount a volume
+    - [`fsutil volume findShrinkBlocker`](help/volume_findshrinkblocker.md) — Find files that are blocking volume shrink
+    - [`fsutil volume fileLayout`](help/volume_filelayout.md) — Query all the information available about the file(s)
+    - [`fsutil volume flush`](help/volume_flush.md) — Flush a volume
+    - [`fsutil volume list`](help/volume_list.md) — List volumes
+    - [`fsutil volume queryCluster`](help/volume_querycluster.md) — Query which file is using a particular cluster
+    - [`fsutil volume queryLabel`](help/volume_querylabel.md) — Query the label for a volume
+    - [`fsutil volume queryNumaInfo`](help/volume_querynumainfo.md) — Queries the NUMA node for the given volume
+    - [`fsutil volume setLabel`](help/volume_setlabel.md) — Set the label for a volume
+    - [`fsutil volume smrGC`](help/volume_smrgc.md) — Control SMR Garbage Collection
+    - [`fsutil volume smrInfo`](help/volume_smrinfo.md) — Query SMR information
+    - [`fsutil volume tpInfo`](help/volume_tpinfo.md) — Query thin provisioning info for the given volume
+    - [`fsutil volume upgrade`](help/volume_upgrade.md) — Trigger an upgrade of the specified volume
+  - `fsutil wim` — Transparent wim hosting management ([docs](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-wim))
+    - [`fsutil wim enumFiles`](help/wim_enumfiles.md) — Enumerate WIM backed files
+    - [`fsutil wim enumWims`](help/wim_enumwims.md) — Enumerate backing WIM files
+    - [`fsutil wim removeWim`](help/wim_removewim.md) — Remove a WIM from backing files
+    - [`fsutil wim queryFile`](help/wim_queryfile.md) — Query the origin of a specific file
+
+## Documentation comparison
+
+The documentation contains these spellings that do not appear in the local command listing:
+- The [WIM examples](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-wim#examples) use `fsutil wim removewims`; the syntax section and local command use `removeWim`.
+- The [resource parameter table](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-resource#parameters) uses `maxextent` and `minextent`; the syntax section and local commands use `maxExtents` and `minExtents`.
+
+Conversely, the local `fsutil file queryExtentsAndRefCounts` command is not listed in the [file command reference](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-file).
